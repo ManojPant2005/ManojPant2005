@@ -1,6 +1,6 @@
 # Hi, I'm Manoj
 
-I'm a .NET Developer based in Delhi with around 2 years of experience in software development. I mainly work with C#, ASP.NET Core, Blazor, and SQL Server.
+I'm a .NET Developer based in Delhi with around 2 years of experience in software development. I mainly work with C#, ASP.NET Core MVC · Blazor | Angular and SQL Server.
 
 I enjoy learning new technologies and building projects to improve my development skills. Here, I share some of my projects, practice work, and things I'm currently learning.
 
@@ -14,7 +14,7 @@ I enjoy learning new technologies and building projects to improve my developmen
 ### Technologies
 
 **Working with:**  
-C# · .NET · ASP.NET Core MVC · Blazor · SQL Server · Entity Framework Core
+C# · .NET · ASP.NET Core MVC · Blazor | Angular · SQL Server · Entity Framework Core
 
 **Currently Exploring:**  
 Docker · Microservices · PostgreSQL · Redis · RabbitMQ · Angular · OAuth 2.0 · OpenID Connect
