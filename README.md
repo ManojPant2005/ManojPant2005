@@ -1,26 +1,29 @@
-# Hi, I'm Manoj 👋
+# Hi, I'm Manoj
 
-I'm a .NET developer from Delhi. For the past 2 years I've been building web apps with C#, Blazor and ASP.NET Core, and most of what I know came from picking something I didn't understand and building it until I did.
+I'm a .NET Developer based in Delhi with around 2 years of experience in software development. I mainly work with C#, ASP.NET Core, Blazor, and SQL Server.
 
-Right now I'm in a "learn it by building it" phase, and this profile is where I keep the evidence.
+I enjoy learning new technologies and building projects to improve my development skills. Here, I share some of my projects, practice work, and things I'm currently learning.
 
-## 🌱 What I'm learning right now
-- **Docker and microservices**: building [EcomLite](https://github.com/ManojPant2005/docker-net-microservices-ecommerce), a .NET 10 e-commerce app split into services behind a YARP gateway, with Redis caching and RabbitMQ messaging
-- **Authentication**: working through OAuth 2.0 and OpenID Connect, including Google sign-in, in [O-Auth-Practices](https://github.com/ManojPant2005/O-Auth-Practices)
-- **Angular**: wiring a real frontend to my .NET APIs in a [full-stack Docker lab](https://github.com/ManojPant2005/fullstack-angular-dotnet-docker)
-- **Problem solving**: a bit of DSA in C# most days
+### Currently Learning
 
-## 🔭 Up next
-CI/CD with GitHub Actions, deploying to Azure, and system design basics.
+- **Docker & Microservices:** Working on [EcomLite](https://github.com/ManojPant2005/docker-net-microservices-ecommerce), a .NET 10 e-commerce project using microservices, YARP, Redis, and RabbitMQ.
+- **OAuth 2.0 & OpenID Connect:** Practising authentication and Google sign-in in [O-Auth-Practices](https://github.com/ManojPant2005/O-Auth-Practices).
+- **Angular:** Learning frontend development and integrating Angular with .NET APIs through my [Full-Stack Docker Project](https://github.com/ManojPant2005/fullstack-angular-dotnet-docker).
+- **DSA:** Practising data structures and algorithms using C#.
 
-## 🛠️ How I learn
-I pick a small project, break it into daily steps, commit as I go, and write down what broke and how I fixed it. If you open any of my repos, you'll see the process, not just the final result.
+### Technologies
 
-## 🧰 What I work with
-**Day to day:** C# · .NET · Blazor · ASP.NET Core MVC · SQL Server · EF Core
-**Learning and practising:** Docker · PostgreSQL · Redis · RabbitMQ · Angular · OAuth/OIDC
+**Working with:**  
+C# · .NET · ASP.NET Core MVC · Blazor · SQL Server · Entity Framework Core
 
-## 📫 Say hi
-pantmanoj2005@gmail.com · [LinkedIn](https://www.linkedin.com/in/manoj-pant-90628824b/)
+**Currently Exploring:**  
+Docker · Microservices · PostgreSQL · Redis · RabbitMQ · Angular · OAuth 2.0 · OpenID Connect
 
-*Always open to talking about .NET, learning in public, or interesting projects.*
+### What's Next?
+
+Exploring CI/CD with GitHub Actions, Azure deployment, and system design.
+
+### Connect
+
+- Email: pantmanoj2005@gmail.com
+- LinkedIn: [Manoj Pant](https://www.linkedin.com/in/manoj-pant-90628824b/)
