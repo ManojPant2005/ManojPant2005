@@ -1,8 +1,10 @@
-# Hi, I'm Manoj
+# Hi, I'm Manoj 👋
 
-I'm a .NET Developer based in Delhi with around 2 years of experience in software development. I mainly work with C#, ASP.NET Core MVC · Blazor | Angular and SQL Server.
+I'm a .NET Developer based in Delhi, India, with around 2 years of professional experience and 4 years of overall experience in software development.
 
-I enjoy learning new technologies and building projects to improve my development skills. Here, I share some of my projects, practice work, and things I'm currently learning.
+My primary tech stack includes **C#, ASP.NET Core MVC, Blazor, Angular, and SQL Server**. I enjoy building web applications, solving real-world problems, and exploring new technologies to continuously improve my development skills.
+
+On this profile, you'll find my personal projects, hands-on experiments, and ongoing learning journey as I continue to grow as a software developer.
 
 ### Currently Learning
 
